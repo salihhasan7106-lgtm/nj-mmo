@@ -6,6 +6,7 @@ import {
   DEFAULT_COLYSEUS_ENDPOINT,
 } from './net/room';
 import { wireCombatControls } from './combat-input';
+import { mountMobileControls } from './ui/mobile-controls';
 import { mountHotbar } from './ui/hotbar';
 import { mountCastBar } from './ui/cast-bar';
 import { mountPlayerVitalsHud } from './hud/player-vitals';
@@ -204,6 +205,7 @@ async function finishWorldEntry(room: NonNullable<Awaited<ReturnType<typeof conn
   startRenderLoop(game);
   mountGameUi(audioSettings);
   wireCombatControls(room, game);
+  mountMobileControls();
   wireRoom(room, game, { audioManager: activeAudioManager });
   window.__consentLeave__ = async () => {
     await room.leave(true);
