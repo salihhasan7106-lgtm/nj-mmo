@@ -12,6 +12,7 @@ export function mountStatAllocate(): HTMLElement {
   if (existing) return existing;
   const panel = document.createElement('div');
   panel.id = ELEMENT_ID;
+  panel.hidden = true;
   panel.style.cssText =
     'background:rgba(0,0,0,0.7);padding:8px;border-radius:4px;' +
     'display:grid;grid-template-columns:repeat(3,1fr);gap:4px';
