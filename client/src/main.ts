@@ -80,7 +80,7 @@ function mountGameUi(audioSettings: AudioSettings): void {
 
   registerPanel('inventory-window', { mount: mountInventoryWindow, hotkey: 'I' });
   registerPanel('skill-window', { mount: mountSkillWindow, hotkey: 'K' });
-  registerPanel('quest-log', { mount: mountQuestLog, hotkey: 'L', aliasHotkeys: ['Q'] });
+  registerPanel('quest-log', { mount: mountQuestLog, hotkey: 'L' });
   registerPanel('world-map', {
     mount: mountWorldMap,
     hotkey: 'M',
